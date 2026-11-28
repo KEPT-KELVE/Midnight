@@ -1,0 +1,2 @@
+Level: Alert
+Note: Do not install Midnight right now. We are aware of a bug that makes build 1600 unbootable.
