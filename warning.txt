@@ -1,2 +1,2 @@
 Level: Note
-Note: We found a bug that stopped build 1600 from starting after it was installed. It is fixed in build 1737, which is now the download.
+Note: We are aware of a bug that made build 1600 unbootable after installing. It has been fixed in build 1737, which is now the download.
