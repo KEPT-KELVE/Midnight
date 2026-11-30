@@ -1,2 +1,2 @@
-Level: Note
-Note: We are aware of a bug that made build 1600 unbootable after installing. It has been fixed in build 1737, which is now the download.
+Level: Warning
+Note: We're aware of a shutdown issue in build 1.112920261120 and are working on a fix. For now, use your device's physical power button.
