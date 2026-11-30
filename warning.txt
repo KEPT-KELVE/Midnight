@@ -1,2 +1,0 @@
-Level: Warning
-Note: We're aware of a shutdown issue in build 1.112920261120 and are working on a fix. For now, use your device's physical power button.
