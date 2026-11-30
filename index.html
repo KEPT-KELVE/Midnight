@@ -6,7 +6,7 @@
 <title>Midnight</title>
 <meta name="description" content="Midnight is a calm, fast desktop operating system built on Debian.">
 <link rel="icon" type="image/png" href="assets/logo-64.png">
-<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/style.css?v=cef0d3ba">
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
@@ -28,20 +28,34 @@
 <main id="main">
 <section class="hero">
   <div class="container">
-    <h1>Midnight</h1>
-    <p class="lead">A calm, fast desktop operating system built on Debian. Midnight 1 is here.</p>
+    <span class="eyebrow">Midnight 1</span>
+    <h1>Calm. Fast. Yours.</h1>
+    <p class="lead">A desktop operating system built on Debian, with its own Start, apps and Settings. Free for everyone.</p>
     <div class="btn-row">
-      <a class="btn btn-primary" href="download.html">Download</a>
-      <a class="btn btn-outline" href="features.html">Explore features</a>
+      <a class="btn btn-light btn-lg" href="download.html">Download Midnight</a>
+      <a class="btn btn-ghost btn-lg" href="features.html">Explore features</a>
     </div>
-    <div class="device"><div class="screen"><img src="assets/shots/desktop.jpg" alt="The Midnight desktop with the taskbar at the bottom" width="1600" height="900"></div><div class="base"></div></div>
+    <p class="meta">Midnight 1.113020260450 · Free · For 64-bit PCs</p>
+    <div class="shot"><img src="assets/shots/desktop.jpg" alt="The Midnight desktop with the taskbar at the bottom" width="1600" height="900"></div>
   </div>
 </section>
 
-<section class="band">
+<section class="band tight">
+  <div class="container">
+    <div class="stats">
+      <div><b>Free</b><span>to download and use</span></div>
+      <div><b>Debian 13</b><span>stable at its core</span></div>
+      <div><b>.exe and .apk</b><span>Windows and Android apps</span></div>
+      <div><b>2013+</b><span>most PCs from 2013 on</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:40px">
   <div class="container" data-showcase>
     <div class="section-title"><h2>Everything you need, ready from the start</h2>
       <p>Apps, settings and tools that work the moment Midnight starts. Nothing extra to set up.</p></div>
+    <div class="showcase-tabs" role="tablist"><button role="tab">Start</button><button role="tab">Settings</button><button role="tab">Full-screen Start</button><button role="tab">Explorer</button><button role="tab">Install</button><button role="tab">First start</button><button role="tab">Sign in</button></div>
       <div class="slide showcase">
         <div class="panel"><h3>Start</h3><p>Your pinned apps, folders and a search box in the middle of the screen. Search finds apps, settings and files, and answers quick questions like sums, units and the time in other cities.</p><a class="more" href="features.html#desktop">Learn more</a></div>
         <div class="shot"><img src="assets/shots/start.jpg" alt="Start in Midnight" width="1600" height="900"></div>
@@ -71,7 +85,6 @@
         <div class="shot"><img src="assets/shots/lock.jpg" alt="Sign in in Midnight" width="1600" height="900"></div>
       </div>
     <div class="showcase-controls"><button class="arrow prev" aria-label="Previous"></button><span class="count">1 of 7</span><button class="arrow next" aria-label="Next"></button></div>
-    <div class="showcase-tabs" role="tablist"><button role="tab">Start</button><button role="tab">Settings</button><button role="tab">Full-screen Start</button><button role="tab">Explorer</button><button role="tab">Install</button><button role="tab">First start</button><button role="tab">Sign in</button></div>
   </div>
 </section>
 
@@ -92,11 +105,32 @@
   </div>
 </section>
 
+<section class="band dark">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="eyebrow" style="color:#cdb2ff">Security</span>
+        <h2>Safe by design, private by default</h2>
+        <p>Midnight doesn't collect your personal data. Protection is on from the first start, and it's easy to understand.</p>
+        <ul>
+          <li>Sign in with a PIN or just your face. Face data never leaves your PC.</li>
+          <li>Admin Approval shows exactly which app wants to change the system.</li>
+          <li>Vault keeps your most private files encrypted until you unlock them.</li>
+          <li>Security updates install by themselves, so you're always protected.</li>
+        </ul>
+        <a class="more" href="features.html#security">Learn about security</a>
+      </div>
+      <div class="media"><img src="assets/shots/lock.jpg" alt="The Midnight lock screen" width="1600" height="900" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
 <section class="band">
   <div class="container">
     <div class="split">
       <div class="media"><img src="assets/shots/setup.jpg" alt="Install Midnight copying the system to the disk" width="1600" height="900" loading="lazy"></div>
       <div>
+        <span class="eyebrow">Install</span>
         <h2>Install it from Windows</h2>
         <p>Open the disc image in Windows and run <b>setup.exe</b>. Setup checks your PC, replaces Windows and keeps your Users folder, so your documents and pictures are waiting for you in Midnight.</p>
         <a class="more" href="install.html">How to install</a>
@@ -137,6 +171,19 @@
   </div>
 </section>
 
+<section class="band" style="padding-top:0">
+  <div class="container">
+    <div class="cta">
+      <h2>Get Midnight today</h2>
+      <p>Free to download. Midnight Setup for Windows downloads it, checks it and puts it on a USB stick for you.</p>
+      <div class="btn-row">
+        <a class="btn btn-light btn-lg" href="download.html">Download Midnight</a>
+        <a class="btn btn-ghost btn-lg" href="specs.html#requirements">Check the requirements</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <div class="container footnotes">
   <p>Screens are from Midnight 1 (build 1-20261128-1737). Some screens were taken in a virtual machine.</p>
   <p>Face sign-in needs a camera. Some features need an internet connection.</p>
@@ -161,12 +208,17 @@
         <li><a href="about.html#trademarks">Trademarks</a></li></ul></div>
     </div>
     <div class="foot-bottom">
-      <span>English (United States)</span>
-      <span>Midnight 1.113020260450</span>
-      <span>© 2026 Midnight project</span>
+      <span class="lang"><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.5"/><path d="M1.5 8h13M8 1.5c2 2 2.8 4.2 2.8 6.5S10 12.5 8 14.5M8 1.5C6 3.5 5.2 5.7 5.2 8S6 12.5 8 14.5"/></svg>English (United States)</span>
+      <span class="right">
+        <a href="about.html#privacy">Privacy</a>
+        <a href="terms.html">Terms of service</a>
+        <a href="about.html#trademarks">Trademarks</a>
+        <span>Midnight 1.113020260450</span>
+        <span>© 2026 Midnight project</span>
+      </span>
     </div>
   </div>
 </footer>
-<script src="assets/site.js"></script>
+<script src="assets/site.js?v=cef0d3ba"></script>
 </body>
 </html>
