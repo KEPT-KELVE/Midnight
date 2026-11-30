@@ -1,0 +1,4 @@
+# The date the terms of service (terms.html) were last updated, as month/day/year.
+# When you change the terms, change this date too and publish both. At their next sign-in, everyone on
+# Midnight is then shown the new terms and asked to accept them. Lines starting with # are ignored.
+Last updated: 11/30/2026
