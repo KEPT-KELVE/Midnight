@@ -1,26 +1,26 @@
 {
-  "name": "Midnight-1.113020260450.iso",
-  "version": "Midnight 1.113020260450",
+  "name": "Midnight-1.121020260224.iso",
+  "version": "Midnight 1.121020260224",
   "kind": "feature",
   "notes": "Feature Update, Bug fixes",
-  "build": "1.113020260450 20261130-1650",
-  "size": 3654465536,
-  "sha256": "bc1a8b4c805ff0c145ab8702c1abc4e01c88f54263c588f14213347811df84b5",
+  "build": "1.121020260224 20261210-1424",
+  "size": 3495327744,
+  "sha256": "9c69713e7f8326bf35ab6e8a13ce31a1cdc53d1a453e1fad11f48953ff943b08",
   "parts": [
     {
-      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.113020260450/Midnight-1.113020260450.iso.part1",
-      "size": 1219493888,
-      "sha256": "941286dbd4a9f7b41025c51bd0b34188096de9861385d3fbab5c064ebbb194d4"
+      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.121020260224/Midnight-1.121020260224.iso.part1",
+      "size": 1167065088,
+      "sha256": "b5ad036f69f6c2b1995a196087721a329c0fc3da742a04d4f259f3957ebb2b6c"
     },
     {
-      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.113020260450/Midnight-1.113020260450.iso.part2",
-      "size": 1219493888,
-      "sha256": "e23464e981b84ec50e862d356b46f4d7555a7579faecaa06a8cb6b86642dba78"
+      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.121020260224/Midnight-1.121020260224.iso.part2",
+      "size": 1167065088,
+      "sha256": "2e86ace7966f32b93a9a5171122704b02cd2aa1321ba001345e720f60797ab60"
     },
     {
-      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.113020260450/Midnight-1.113020260450.iso.part3",
-      "size": 1215477760,
-      "sha256": "086c0e66b549992575efc6d62fb529f01a50ad3bff67323ca493f9bf0b803363"
+      "url": "https://github.com/KEPT-KELVE/Midnight/releases/download/v1.121020260224/Midnight-1.121020260224.iso.part3",
+      "size": 1161197568,
+      "sha256": "acef2584ef24fc742c81d641e472f30b6cd264865d3ab9f413d7181d6ef8ad70"
     }
   ]
 }
